@@ -7,19 +7,15 @@
 <a href="https://joshuafields.uk/assets/docs/joshua-fields-cv.pdf"><img src="./assets/pill-cv.svg" width="23%" alt="Résumé PDF"/></a>
 <a href="https://joshuafields.uk/hire"><img src="./assets/pill-hire.svg" width="23%" alt="Hire me"/></a>
 
-<br/><br/>
 
 <a href="https://github.com/Joshua-Fields/pemba"><img src="./assets/pemba.svg" width="100%" alt="pemba: Zanzibar-style authorization embedded in your process. pip install pemba"/></a>
 
-<br/><br/>
 
 <a href="https://join-needle.com"><img src="./assets/needle.svg" width="100%" alt="Needle: dating without the endless swipe. Join the waitlist at join-needle.com"/></a>
 
-<br/><br/>
 
 <a href="https://joshuafields.uk"><img src="./assets/work.svg" width="100%" alt="Selected work: Prysm, Monstro, Venaglass, Emma AI, Leonardo"/></a>
 
-<br/><br/>
 
 <img src="./assets/stack.svg" width="100%" alt="Python, Rust, Go, TypeScript, React, Next.js, FastAPI, PostgreSQL, Redis, SpiceDB, LiveKit, LangGraph, Three.js, GLSL, Docker, Kubernetes, AWS, GCP, Airflow, Spark"/>
 
