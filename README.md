@@ -60,7 +60,11 @@ pip install pemba        # or: cargo add pemba
 
 ### `$ tail ./writing`
 
-<!-- BLOG-POST-LIST:START -->
+<!-- BLOG-POST-LIST:START -->- [Per-object permissions in Django that roll back with atomic&lpar;&rpar;](https://dev.to/joshua-fields-dev/per-object-permissions-in-django-that-roll-back-with-atomic-31l1) <sub>· Nov 2026</sub>
+- [Keeping Revisions in Commit Order on Postgres](https://dev.to/joshua-fields-dev/keeping-revisions-in-commit-order-on-postgres-2a7i) <sub>· Oct 2026</sub>
+- [Building pemba: An Embedded Zanzibar-Style Authorization Engine in Rust](https://dev.to/joshua-fields-dev/building-pemba-an-embedded-zanzibar-style-authorization-engine-in-rust-100f) <sub>· Oct 2026</sub>
+- [Designing Explainable AI Matchmaking Systems](https://dev.to/joshua-fields-dev/designing-explainable-ai-matchmaking-systems-3gig) <sub>· Jun 2026</sub>
+- [Building Real-Time Voice AI Applications with LiveKit and FastAPI](https://dev.to/joshua-fields-dev/building-real-time-voice-ai-applications-with-livekit-and-fastapi-pae) <sub>· Jun 2026</sub>
 <!-- BLOG-POST-LIST:END -->
 
 <br/>
