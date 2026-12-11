@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="pemba resolving a permission check: user:joshua is a member of group:eng, a viewer of folder:specs, which is the parent of doc:roadmap — allowed">
+<style>
+*{font-family:'JetBrains Mono','SFMono-Regular',Consolas,monospace}
+.q{font-size:18px;fill:#d4d4d4} .k{fill:#7CF5FF}
+.ttl{font:700 15px 'JetBrains Mono',Consolas,monospace;letter-spacing:3px;fill:#737373}
+.nl{font-size:16px;fill:#f5f5f5} .rl{font-size:13px;fill:#8a8a8a}
+.hl{opacity:0;animation:hl 6s infinite}
+@keyframes hl{0%{opacity:0}4%{opacity:1}70%{opacity:1}80%,100%{opacity:0}}
+.edge{stroke-dasharray:1;stroke-dashoffset:1;animation:draw 6s infinite}
+@keyframes draw{0%{stroke-dashoffset:1}8%{stroke-dashoffset:0}70%{stroke-dashoffset:0;opacity:1}80%,100%{stroke-dashoffset:0;opacity:0}}
+.ok{opacity:0;animation:ok 6s 3.6s infinite}
+.res{opacity:0;animation:ok2 6s infinite}
+@keyframes ok2{0%,58%{opacity:0}62%,72%{opacity:1}80%,100%{opacity:0}}
+</style>
+<rect width="1200" height="300" rx="18" fill="#0a0a0a" stroke="#262626"/>
+<text x="55" y="52" class="ttl">PEMBA · ZANZIBAR-STYLE AUTHZ, EMBEDDED IN-PROCESS</text>
+<text x="55" y="95" class="q"><tspan class="k">check</tspan>(user:joshua, <tspan class="k">view</tspan>, doc:roadmap)</text>
+<g class="node" style="animation-delay:0.4s"><rect x="55" y="149" width="190" height="52" rx="12" fill="#111" stroke="#333"/><rect class="hl" style="animation-delay:0.4s" x="55" y="149" width="190" height="52" rx="12" fill="none" stroke="#7CF5FF"/><text x="150" y="181" text-anchor="middle" class="nl">user:joshua</text></g><g class="node" style="animation-delay:1.3s"><rect x="355" y="149" width="190" height="52" rx="12" fill="#111" stroke="#333"/><rect class="hl" style="animation-delay:1.3s" x="355" y="149" width="190" height="52" rx="12" fill="none" stroke="#7CF5FF"/><text x="450" y="181" text-anchor="middle" class="nl">group:eng</text></g><g class="node" style="animation-delay:2.2s"><rect x="655" y="149" width="190" height="52" rx="12" fill="#111" stroke="#333"/><rect class="hl" style="animation-delay:2.2s" x="655" y="149" width="190" height="52" rx="12" fill="none" stroke="#7CF5FF"/><text x="750" y="181" text-anchor="middle" class="nl">folder:specs</text></g><g class="node" style="animation-delay:3.1s"><rect x="955" y="149" width="190" height="52" rx="12" fill="#111" stroke="#333"/><rect class="hl" style="animation-delay:3.1s" x="955" y="149" width="190" height="52" rx="12" fill="none" stroke="#7CF5FF"/><text x="1050" y="181" text-anchor="middle" class="nl">doc:roadmap</text></g><line x1="245" y1="175" x2="355" y2="175" stroke="#333" stroke-width="2"/><line x1="245" y1="175" x2="355" y2="175" stroke="#7CF5FF" stroke-width="2" class="edge" style="animation-delay:0.85s" pathLength="1"/><text x="300.0" y="161" text-anchor="middle" class="rl">member</text><line x1="545" y1="175" x2="655" y2="175" stroke="#333" stroke-width="2"/><line x1="545" y1="175" x2="655" y2="175" stroke="#7CF5FF" stroke-width="2" class="edge" style="animation-delay:1.75s" pathLength="1"/><text x="600.0" y="161" text-anchor="middle" class="rl">viewer</text><line x1="845" y1="175" x2="955" y2="175" stroke="#333" stroke-width="2"/><line x1="845" y1="175" x2="955" y2="175" stroke="#7CF5FF" stroke-width="2" class="edge" style="animation-delay:2.65s" pathLength="1"/><text x="900.0" y="161" text-anchor="middle" class="rl">parent → view</text>
+<g class="res"><rect x="55" y="235" width="160" height="38" rx="10" fill="#7CF5FF" fill-opacity=".12" stroke="#7CF5FF"/><text x="135" y="260" text-anchor="middle" class="q" fill="#7CF5FF" style="fill:#7CF5FF">✓ ALLOWED</text></g>
+</svg>
