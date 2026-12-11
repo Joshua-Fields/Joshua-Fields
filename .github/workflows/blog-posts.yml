@@ -17,6 +17,6 @@ jobs:
         with:
           feed_list: "https://dev.to/feed/joshua-fields-dev"
           max_post_count: 5
-          template: "- [$title]($url) <sub>· $date</sub>$newline"
+          template: "$newline- [$title]($url) <sub>· $date</sub>"
           date_format: "mmm yyyy"
           commit_message: "chore: refresh latest writing"
